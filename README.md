@@ -1,4 +1,4 @@
-# Background Guard (KernelSU WebUI)
+# BackgroundGuard 
 
 🪬Stop unwanted apps from running in the background, auto-starting at boot, or draining battery. Manage everything from a clean WebUI inside the KernelSU manager.
 
